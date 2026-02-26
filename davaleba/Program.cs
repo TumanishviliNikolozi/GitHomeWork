@@ -12,7 +12,7 @@
 
         // დავალება 3
 
-        Console.WriteLine(PossiblePalindrome("acabbaa"));
+        
     }
 
     public static string AlphabetIndex(string word)
@@ -58,25 +58,5 @@
     }
 
 
-    public static bool PossiblePalindrome(string text)
-    {
-    Dictionary<char, int> freq = new Dictionary<char, int>();
-
-    foreach (char c in text)
-    {
-        if (freq.ContainsKey(c))
-            freq[c]++;
-        else
-            freq[c] = 1;
-    }
-
-    int oddCount = 0;
-    foreach (var count in freq.Values)
-    {
-        if (count % 2 != 0)
-            oddCount++;
-    }
-
-    return oddCount <= 1;
-    }
+    
 }
